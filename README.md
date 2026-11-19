@@ -12,8 +12,8 @@ This is a Lean formalization of the numbered results of Richard P. Stanley's *En
 * Chapter 4, Rational generating functions (106 results): quasipolynomials, linear Diophantine equations and the transfer-matrix method.
 * Chapter 5, Trees and the composition of generating functions (83 results): the exponential formula, tree enumeration and Lagrange inversion.
 * Chapter 6, Algebraic, D-finite and noncommutative generating functions (85 results): algebraic and D-finite series and Catalan numbers.
-* Chapter 7, Symmetric functions (258 results): Schur functions, the RSK algorithm, the hook length formula and the characters of the symmetric group.
-* Appendix 1 to Chapter 7 (51 results): Knuth equivalence, jeu de taquin and the Littlewood-Richardson rule.
+* Chapter 7, Symmetric functions (256 results): Schur functions, the RSK algorithm, the hook length formula and the characters of the symmetric group.
+* Appendix 1 to Chapter 7 (50 results): Knuth equivalence, jeu de taquin and the Littlewood-Richardson rule.
 * Appendix 2 to Chapter 7 (41 results): the polynomial characters of the general linear group.
 
 See [§Formal Challenge](#formal-challenge) for a formal certificate.
