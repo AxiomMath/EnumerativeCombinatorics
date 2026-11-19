@@ -1,0 +1,33 @@
+name = "EnumerativeCombinatorics"
+defaultTargets = ["EnumerativeCombinatorics"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+# Mathlib's standard linter set. The `weak.` prefix means Lake will not fail if a
+# revision does not define the option. Enabling it here is what makes the
+# mechanically-enforceable half of the style rules enforced from now on.
+weak.linter.mathlibStandardSet = true
+
+# The Mathlib pin matches `lean-toolchain` (leanprover/lean4:v4.33.0). Bump the two in ONE
+# commit, then regenerate `lake-manifest.json` and re-provision Axile.
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "db584cd6d46c92f209a44c0f1c829460d327499d"
+
+
+[[lean_lib]]
+name = "EnumerativeCombinatorics"
+
+# The comparator pair. Deliberately NOT in defaultTargets: `Challenge` carries a
+# permanent `sorry` (its statements are the artifact), and `lake lint` derives its
+# scope from the default targets. The comparator builds both modules itself.
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
