@@ -18,6 +18,8 @@ This is a Lean formalization of the numbered results of Richard P. Stanley's *En
 
 See [§Formal Challenge](#formal-challenge) for a formal certificate.
 
+The website https://enumerativecombinatorics.axiommath.ai has an interactive blueprint of every definition and result, with its dependencies and its Lean declarations, and a dependency graph.
+
 ## Dependencies
 
 This depends on [Mathlib](https://github.com/leanprover-community/mathlib4).
